@@ -8,3 +8,5 @@ The data for our package is from the ESPN Cricinfo website, specifically the Sta
 
 
 ### Table of Contents
+
+[Series Class](https://github.com/aadrijupadya/CricCatapult/wiki/Series)
