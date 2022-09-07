@@ -5,6 +5,10 @@ One of the goals of CricCatapult is to maintain extensive documentation similar 
 ### Data
 
 The data for our package is from the ESPN Cricinfo website, specifically the Statsguru historical database and JSON data from Cricsheet (another extensive cricket data source).
+#### Cricinfo
+https://stats.espncricinfo.com/ci/engine/records/index.html
+#### Cricsheet
+https://cricsheet.org
 
 
 ### Table of Contents
